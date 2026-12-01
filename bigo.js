@@ -39,6 +39,7 @@
             note: "For graphs, V is the number of vertices (nodes) and E is the number of edges."
         },
 
+
         structures: {
             cols: ["Structure", "Access", "Search", "Insert", "Delete", "Space"],
             plain: [],
@@ -55,9 +56,13 @@
             note: "Mostly average case. A hash map degrades to O(n) with many collisions, and an unbalanced BST degrades to O(n). " +
                   "Stack and queue operations are on the top or ends. Heap access means peeking at the root, and heap delete means extracting it."
         }
+
     };
 
-    // pick a colour class from the text of a complexity
+
+
+
+    //pick a colour class from the text of a complexity
     function rate(text) {
         if (/!|∞|year|2ⁿ|\^n/.test(text)) return "awful";
         if (/²|³/.test(text)) return "bad";
